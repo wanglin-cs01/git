@@ -1,0 +1,15 @@
+﻿# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 编辑器
+.vscode/
+.idea/
+
+# 依赖与构建产物
+node_modules/
+__pycache__/
+*.pyc
+dist/
+build/
